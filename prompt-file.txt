@@ -1,0 +1,3 @@
+Build a make.fun bounty entry. Bounty: u-deysumbrella-one-line-one-laugh-e0cdcda9 — "One Line, One Laugh", $2 pool, winner-takes-all, FREE entry, deadline 23:10 WIB 26 Nov 2026. Brief: a single funny line, a joke about anything at all, capped at 140 characters — the laugh has to arrive fast and the wording has to do all the work. A judge model reads entries two at a time and picks the funnier one.
+
+Write a Python program (stdlib only, deterministic) that writes exactly one funny line to /output/entry.txt, max 140 characters, no trailing newline. Draft 2-3 candidate lines, reject the obvious ones with reasons, and pick the funniest, freshest line.
